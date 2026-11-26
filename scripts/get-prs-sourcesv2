@@ -72,6 +72,9 @@ if [ -n "$include_group" ]; then
         fi
         ./qb "${qb_opts[@]}" -c "$component" package fetch
         components="$components $component"
+        devel_dir="artifacts/components/$component/noversion"
+        mkdir -p "$devel_dir"
+        echo -n 1000 > "$devel_dir/devel"
     done
 fi
 
