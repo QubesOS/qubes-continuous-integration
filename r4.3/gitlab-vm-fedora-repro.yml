@@ -1,13 +1,13 @@
-r4.3:repro:vm-fc43:
-  extends: .r4.3_components_repro
-  needs:
-    - r4.3:prep:sources
-    - r4.3:build:vm-fc43
-  allow_failure: true
-
 r4.3:repro:vm-fc44:
   extends: .r4.3_components_repro
   needs:
     - r4.3:prep:sources
     - r4.3:build:vm-fc44
+  allow_failure: true
+
+r4.3:repro:vm-fc45:
+  extends: .r4.3_components_repro
+  needs:
+    - r4.3:prep:sources
+    - r4.3:build:vm-fc45
   allow_failure: true

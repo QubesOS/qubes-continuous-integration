@@ -49,8 +49,8 @@ distributions:
              threads: 2
   - vm-bookworm
   - vm-trixie
-  - vm-fc43
   - vm-fc44
+  - vm-fc45
   - vm-archlinux
   - vm-jammy
   - vm-noble

@@ -1,11 +1,11 @@
-r4.3:install:vm-fc43:
-  extends: .r4.3_components_install
-  needs:
-    - r4.3:prep:sources
-    - r4.3:build:vm-fc43
-
 r4.3:install:vm-fc44:
   extends: .r4.3_components_install
   needs:
     - r4.3:prep:sources
     - r4.3:build:vm-fc44
+
+r4.3:install:vm-fc45:
+  extends: .r4.3_components_install
+  needs:
+    - r4.3:prep:sources
+    - r4.3:build:vm-fc45
